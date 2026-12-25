@@ -1,0 +1,6 @@
+-r ../requirements-phase6.txt
+fastapi==0.168.4
+pydantic==2.14.4
+starlette==1.11.2
+uvicorn==0.47.0
+httpx==0.29.0

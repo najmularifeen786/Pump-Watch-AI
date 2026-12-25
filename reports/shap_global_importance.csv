@@ -1,0 +1,383 @@
+column,feature,predictor,overall,rank
+323,categories__extraction_type_gravity,extraction_type,0.1533352975894619,1
+5,numeric__pump_age,pump_age,0.1526731350515239,2
+380,categories__waterpoint_type_other,waterpoint_type,0.11166884695281627,3
+0,skewed__amount_tsh,amount_tsh,0.10379921730618698,4
+4,numeric__latitude,latitude,0.10294572806297364,5
+1,skewed__population,population,0.10123433198399338,6
+2,numeric__gps_height,gps_height,0.09261402688211302,7
+3,numeric__longitude,longitude,0.090732955755699,8
+329,categories__extraction_type_other,extraction_type,0.089098641289255,9
+156,categories__region_iringa,region,0.055999003802358144,10
+352,categories__payment_type_never pay,payment_type,0.055473432519246225,11
+356,categories__payment_type_unknown,payment_type,0.04352696994560921,12
+376,categories__waterpoint_type_communal standpipe,waterpoint_type,0.0388650067795708,13
+377,categories__waterpoint_type_communal standpipe multiple,waterpoint_type,0.03850531790829715,14
+364,categories__water_quality_unknown,water_quality,0.037549258125558545,15
+378,categories__waterpoint_type_hand pump,waterpoint_type,0.034668729241353176,16
+237,categories__lga_infrequent_sklearn,lga,0.0329742973541322,17
+7,numeric__month_sin,month_sin,0.03244334893680029,18
+373,categories__source_spring,source,0.03218644596137815,19
+173,categories__region_tanga,region,0.03130746597684535,20
+12,flags__scheme_name_missing,scheme_name_missing,0.031179314586813334,21
+351,categories__payment_type_monthly,payment_type,0.029511026845065045,22
+324,categories__extraction_type_india mark ii,extraction_type,0.02859831947204693,23
+345,categories__management_vwc,management,0.02676221254119231,24
+328,categories__extraction_type_nira/tanira,extraction_type,0.025427390319696996,25
+355,categories__payment_type_per bucket,payment_type,0.02320136746079944,26
+312,categories__scheme_management_vwc,scheme_management,0.022956039882604102,27
+368,categories__source_machine dbh,source,0.022807309090598027,28
+8,numeric__month_cos,month_cos,0.0223195666094507,29
+145,categories__basin_lake nyasa,basin,0.01908862476102124,30
+36,categories__funder_government of tanzania,funder,0.017107597231756273,31
+79,categories__funder_infrequent_sklearn,funder,0.01665834631549266,32
+167,categories__region_pwani,region,0.016587030558556606,33
+6,numeric__recorded_year,recorded_year,0.0160544377826472,34
+186,categories__lga_kahama,lga,0.01548464172676857,35
+379,categories__waterpoint_type_improved spring,waterpoint_type,0.015352765855238752,36
+149,categories__basin_pangani,basin,0.014902176406699526,37
+177,categories__lga_bariadi,lga,0.014466487038811001,38
+372,categories__source_shallow well,source,0.014464687298977213,39
+99,categories__installer_dwe,installer,0.014256520936173057,40
+301,categories__ward_infrequent_sklearn,ward,0.014150371781700541,41
+318,categories__permit_false,permit,0.013973376403820464,42
+367,categories__source_lake,source,0.013697364699933401,43
+350,categories__payment_type_annually,payment_type,0.013276115895961567,44
+212,categories__lga_moshi rural,lga,0.012531452187642724,45
+371,categories__source_river,source,0.012519043948611279,46
+150,categories__basin_rufiji,basin,0.0122607426499214,47
+370,categories__source_rainwater harvesting,source,0.011962760931374827,48
+81,categories__installer___missing__,installer,0.0114885622484783,49
+15,flags__amount_zero,amount_zero,0.011140550282432493,50
+172,categories__region_tabora,region,0.010651009243997298,51
+34,categories__funder_germany republi,funder,0.010367962545087725,52
+104,categories__installer_gove,installer,0.009939383619285034,53
+197,categories__lga_kyela,lga,0.009851333836030764,54
+86,categories__installer_central government,installer,0.009828457857563734,55
+304,categories__public_meeting_true,public_meeting,0.009304371724659385,56
+217,categories__lga_muleba,lga,0.009264835785787984,57
+106,categories__installer_government,installer,0.009060724383549603,58
+320,categories__extraction_type_afridev,extraction_type,0.00888628472205154,59
+319,categories__permit_true,permit,0.008878718341130024,60
+143,categories__installer_infrequent_sklearn,installer,0.008651829479690003,61
+342,categories__management_private operator,management,0.00818100106487119,62
+363,categories__water_quality_soft,water_quality,0.008174038086881774,63
+38,categories__funder_hifab,funder,0.00788140703930197,64
+302,categories__public_meeting___missing__,public_meeting,0.007828653427083346,65
+326,categories__extraction_type_ksb,extraction_type,0.007353902799790951,66
+147,categories__basin_lake tanganyika,basin,0.0072238847521767235,67
+334,categories__extraction_type_swn 80,extraction_type,0.0070762043947761475,68
+303,categories__public_meeting_false,public_meeting,0.006980914521061925,69
+129,categories__installer_sengerema water department,installer,0.006828940573338156,70
+170,categories__region_shinyanga,region,0.006518617199921331,71
+166,categories__region_mwanza,region,0.006322632420017024,72
+305,categories__scheme_management___missing__,scheme_management,0.006141828842461307,73
+162,categories__region_mara,region,0.006140716738338465,74
+187,categories__lga_karagwe,lga,0.006063252246028072,75
+144,categories__basin_internal,basin,0.005970725649049329,76
+153,categories__region_arusha,region,0.005807388542075169,77
+108,categories__installer_hesawa,installer,0.005778560884011737,78
+126,categories__installer_rwe,installer,0.0056183355179361206,79
+23,categories__funder_danida,funder,0.005558933322283991,80
+349,categories__management_wug,management,0.00536740383286814,81
+232,categories__lga_singida rural,lga,0.005320279772791128,82
+360,categories__water_quality_milky,water_quality,0.005269195463442104,83
+327,categories__extraction_type_mono,extraction_type,0.00522606623049508,84
+220,categories__lga_namtumbo,lga,0.0051444388166809385,85
+181,categories__lga_geita,lga,0.005117943120651704,86
+230,categories__lga_shinyanga rural,lga,0.004874207066898058,87
+75,categories__funder_world bank,funder,0.004863676591267978,88
+205,categories__lga_mbeya rural,lga,0.00478807514031328,89
+361,categories__water_quality_salty,water_quality,0.004762173578652463,90
+52,categories__funder_netherlands,funder,0.004754155876253003,91
+146,categories__basin_lake rukwa,basin,0.0045997906923200636,92
+191,categories__lga_kilombero,lga,0.004522725867653988,93
+366,categories__source_hand dtw,source,0.004474549245797799,94
+333,categories__extraction_type_submersible,extraction_type,0.004298547419090118,95
+10,flags__age_unknown,age_unknown,0.00427052471971676,96
+164,categories__region_morogoro,region,0.004208310728352354,97
+347,categories__management_water board,management,0.004199832041332019,98
+313,categories__scheme_management_water authority,scheme_management,0.0041170715374146604,99
+314,categories__scheme_management_water board,scheme_management,0.0040915587713270425,100
+316,categories__scheme_management_wug,scheme_management,0.0040226737104019535,101
+200,categories__lga_magu,lga,0.004020091532806383,102
+97,categories__installer_dmdd,installer,0.003934828513315217,103
+17,categories__funder___missing__,funder,0.0038161988347354095,104
+37,categories__funder_hesawa,funder,0.0038089042546143644,105
+148,categories__basin_lake victoria,basin,0.00380643985160682,106
+65,categories__funder_rwssp,funder,0.0037539559623313407,107
+151,categories__basin_ruvuma / southern coast,basin,0.0037142200191708293,108
+338,categories__management_company,management,0.0036248405683436268,109
+189,categories__lga_kibondo,lga,0.0034983585149234095,110
+231,categories__lga_siha,lga,0.0034534217424480314,111
+14,flags__gps_height_zero,gps_height_zero,0.0034197622283009036,112
+88,categories__installer_commu,installer,0.00341217628837806,113
+182,categories__lga_hai,lga,0.003387567344951338,114
+353,categories__payment_type_on failure,payment_type,0.0033550480809310394,115
+174,categories__lga_arusha rural,lga,0.003320128642564624,116
+317,categories__permit___missing__,permit,0.003312967721283061,117
+27,categories__funder_district council,funder,0.0033084309385067565,118
+152,categories__basin_wami / ruvu,basin,0.003241988593817752,119
+169,categories__region_ruvuma,region,0.0031384537085776703,120
+30,categories__funder_dwsp,funder,0.0030767278337255205,121
+185,categories__lga_iringa rural,lga,0.002965291350090927,122
+201,categories__lga_makete,lga,0.0029483147133416115,123
+163,categories__region_mbeya,region,0.0029342044942470384,124
+180,categories__lga_bunda,lga,0.0028450739340647323,125
+341,categories__management_parastatal,management,0.0028303262262823876,126
+203,categories__lga_maswa,lga,0.002789375743125796,127
+159,categories__region_kilimanjaro,region,0.002694689001795776,128
+175,categories__lga_babati,lga,0.002635679061574081,129
+195,categories__lga_korogwe,lga,0.0026173313667447987,130
+358,categories__water_quality_fluoride,water_quality,0.0025853572328856894,131
+74,categories__funder_wateraid,funder,0.002556927063169467,132
+69,categories__funder_tcrs,funder,0.0025077339635554844,133
+87,categories__installer_ces,installer,0.002449256253265715,134
+11,flags__coordinates_valid,coordinates_valid,0.0023334473345287643,135
+215,categories__lga_mtwara rural,lga,0.00233223740157967,136
+76,categories__funder_world vision,funder,0.0022929463101752615,137
+71,categories__funder_unicef,funder,0.002283754966621715,138
+92,categories__installer_danida,installer,0.002256775404440288,139
+325,categories__extraction_type_india mark iii,extraction_type,0.0022203801376551075,140
+158,categories__region_kigoma,region,0.002187110209567283,141
+57,categories__funder_plan int,funder,0.0021430583197156465,142
+194,categories__lga_kondoa,lga,0.0021223327431106136,143
+365,categories__source_dam,source,0.002091000734238968,144
+233,categories__lga_songea rural,lga,0.0020904294989193962,145
+89,categories__installer_community,installer,0.0020867878262527955,146
+199,categories__lga_lushoto,lga,0.002069038304243274,147
+309,categories__scheme_management_private operator,scheme_management,0.002057533280122667,148
+42,categories__funder_kiliwater,funder,0.002056427353751041,149
+176,categories__lga_bagamoyo,lga,0.0020410106374851504,150
+315,categories__scheme_management_wua,scheme_management,0.0020314172809712274,151
+53,categories__funder_norad,funder,0.0020284087191083165,152
+271,categories__ward_mamire,ward,0.002027732377299555,153
+134,categories__installer_unicef,installer,0.0020005052074932566,154
+157,categories__region_kagera,region,0.0019948969066670014,155
+98,categories__installer_dw,installer,0.001979708435498848,156
+26,categories__funder_dhv,funder,0.001960355984964059,157
+54,categories__funder_oikos e.afrika,funder,0.0019482093491106146,158
+196,categories__lga_kwimba,lga,0.00191853153007293,159
+188,categories__lga_kasulu,lga,0.0019166840669767864,160
+95,categories__installer_district council,installer,0.0018492897501963923,161
+133,categories__installer_twesa,installer,0.0017992817332390056,162
+306,categories__scheme_management_company,scheme_management,0.0017937811505607587,163
+155,categories__region_dodoma,region,0.0017836485804329416,164
+354,categories__payment_type_other,payment_type,0.0017336246715864301,165
+213,categories__lga_mpanda,lga,0.0017249316338905296,166
+29,categories__funder_dwe,funder,0.0016537898191146267,167
+224,categories__lga_nzega,lga,0.0016411057993014155,168
+227,categories__lga_rungwe,lga,0.00161808130411729,169
+46,categories__funder_lga,funder,0.0016037407340415797,170
+208,categories__lga_meatu,lga,0.0015152974516272476,171
+68,categories__funder_tasaf,funder,0.0015009037012384695,172
+267,categories__ward_maji ya chai,ward,0.0014999705370087508,173
+307,categories__scheme_management_other,scheme_management,0.0014969465844045914,174
+161,categories__region_manyara,region,0.0014765970151159535,175
+375,categories__waterpoint_type_cattle trough,waterpoint_type,0.0014351577984438332,176
+91,categories__installer_danid,installer,0.0014333669513335843,177
+183,categories__lga_ilala,lga,0.0014296196389169669,178
+43,categories__funder_kkkt,funder,0.0014083014488200432,179
+184,categories__lga_iramba,lga,0.0014079561625919646,180
+121,categories__installer_norad,installer,0.0013995607830274979,181
+348,categories__management_wua,management,0.0013502889152003492,182
+113,categories__installer_kiliwater,installer,0.0013478569015906638,183
+114,categories__installer_kkkt,installer,0.0013403914122115566,184
+357,categories__water_quality_coloured,water_quality,0.0012815446621094377,185
+171,categories__region_singida,region,0.0012802967471853626,186
+56,categories__funder_oxfarm,funder,0.0012725109964974726,187
+77,categories__funder_wsdp,funder,0.001258147386981303,188
+246,categories__ward_igosi,ward,0.0012348683599267046,189
+13,flags__population_zero,population_zero,0.0012305603486967738,190
+209,categories__lga_meru,lga,0.001226521082563583,191
+248,categories__ward_ilolangulu,ward,0.001204110576190336,192
+154,categories__region_dar es salaam,region,0.0011954969173615612,193
+229,categories__lga_serengeti,lga,0.0011675624570356218,194
+140,categories__installer_world vision,installer,0.00116092323564006,195
+210,categories__lga_mkuranga,lga,0.001158053564339752,196
+225,categories__lga_rombo,lga,0.001156474532400596,197
+136,categories__installer_wananchi,installer,0.001133738999582723,198
+228,categories__lga_same,lga,0.001098139853084134,199
+138,categories__installer_wedeco,installer,0.0010794326469421552,200
+190,categories__lga_kigoma rural,lga,0.0010588046511604712,201
+22,categories__funder_ces(gmbh),funder,0.0010555900095785544,202
+59,categories__funder_private individual,funder,0.0010485443034526267,203
+168,categories__region_rukwa,region,0.0010471594250624162,204
+202,categories__lga_masasi,lga,0.0010305838445267607,205
+222,categories__lga_njombe,lga,0.0010191193282626956,206
+19,categories__funder_adra,funder,0.0009749929163417012,207
+274,categories__ward_masama magharibi,ward,0.0009566251938776986,208
+207,categories__lga_mbozi,lga,0.0009422470178964207,209
+256,categories__ward_kidatu,ward,0.0009128174266875248,210
+178,categories__lga_bukoba rural,lga,0.0009068830402081252,211
+124,categories__installer_rc,installer,0.0008982589457218634,212
+339,categories__management_other,management,0.0008807302110605649,213
+116,categories__installer_kuwait,installer,0.0008766487955197286,214
+62,categories__funder_roman,funder,0.0008698821845407413,215
+24,categories__funder_ded,funder,0.0008545108268168405,216
+192,categories__lga_kilosa,lga,0.0008493214338242978,217
+128,categories__installer_sema,installer,0.0008437884750173908,218
+346,categories__management_water authority,management,0.0008287322393674598,219
+218,categories__lga_mvomero,lga,0.0008260813366303666,220
+308,categories__scheme_management_parastatal,scheme_management,0.0008129935522408387,221
+226,categories__lga_rufiji,lga,0.000801800980052711,222
+109,categories__installer_idara ya maji,installer,0.0007761250071897848,223
+50,categories__funder_mission,funder,0.0007651721638833806,224
+221,categories__lga_ngara,lga,0.0007498877949344624,225
+330,categories__extraction_type_other - play pump,extraction_type,0.0007493883669839608,226
+258,categories__ward_kimochi,ward,0.0007420624017309819,227
+259,categories__ward_kiranyi,ward,0.0007369417943470278,228
+84,categories__installer_amref,installer,0.0007291730440475173,229
+270,categories__ward_malindi,ward,0.0007106830928030225,230
+73,categories__funder_water,funder,0.0007041517574081357,231
+285,categories__ward_ngarenanyuki,ward,0.0007030008309042395,232
+290,categories__ward_siha kati,ward,0.0006756432929541917,233
+223,categories__lga_nkasi,lga,0.0006487507917552946,234
+369,categories__source_other,source,0.0006463707558139273,235
+111,categories__installer_jaica,installer,0.0006415146194646697,236
+238,categories__ward_bugarama,ward,0.0006401922937280386,237
+44,categories__funder_kkkt_makwale,funder,0.0006376464095106102,238
+55,categories__funder_oxfam,funder,0.0006328344886869821,239
+122,categories__installer_oxfam,installer,0.0006209776607514869,240
+70,categories__funder_unhcr,funder,0.0006156359941415454,241
+216,categories__lga_mufindi,lga,0.000608460903723062,242
+292,categories__ward_simbo,ward,0.0006080175724743643,243
+132,categories__installer_tcrs,installer,0.0006013224697093846,244
+331,categories__extraction_type_other - rope pump,extraction_type,0.0005978908175992767,245
+236,categories__lga_ulanga,lga,0.0005922675536804642,246
+85,categories__installer_centr,installer,0.0005912494698522246,247
+20,categories__funder_amref,funder,0.000584037289763698,248
+294,categories__ward_tinde,ward,0.0005740668542084071,249
+198,categories__lga_ludewa,lga,0.0005738718740990711,250
+272,categories__ward_maposeni,ward,0.0005332470070206909,251
+251,categories__ward_itete,ward,0.0005260225989461709,252
+281,categories__ward_msindo,ward,0.0005254049075026462,253
+125,categories__installer_rc church,installer,0.00048805927828701284,254
+40,categories__funder_jaica,funder,0.00048577029991423993,255
+160,categories__region_lindi,region,0.0004852870899384244,256
+105,categories__installer_gover,installer,0.0004847803766490266,257
+241,categories__ward_chinamili,ward,0.00047230914374670944,258
+16,categories__funder_0,funder,0.00046506162106879834,259
+100,categories__installer_dwsp,installer,0.0004611067172111991,260
+206,categories__lga_mbinga,lga,0.00044245679698312113,261
+179,categories__lga_bukombe,lga,0.00043935417221588666,262
+61,categories__funder_rc church,funder,0.0004226626990823964,263
+118,categories__installer_lga,installer,0.00042119185099927535,264
+41,categories__funder_jica,funder,0.0004114537990248205,265
+287,categories__ward_nkungulu,ward,0.00041103451929344983,266
+21,categories__funder_ces (gmbh),funder,0.0004063734393083605,267
+60,categories__funder_rc,funder,0.0003970318256712438,268
+18,categories__funder_adb,funder,0.0003925978220709569,269
+165,categories__region_mtwara,region,0.00039196964208869454,270
+335,categories__extraction_type_walimi,extraction_type,0.0003918565914345893,271
+120,categories__installer_mwe,installer,0.00038227022595168215,272
+94,categories__installer_distri,installer,0.00038027511692797665,273
+277,categories__ward_mdandu,ward,0.00037609330526356646,274
+214,categories__lga_mpwapwa,lga,0.00037182787227314974,275
+298,categories__ward_wanging'ombe,ward,0.0003712157008751546,276
+219,categories__lga_mwanga,lga,0.00036760156212273313,277
+193,categories__lga_kilwa,lga,0.0003599922881744887,278
+139,categories__installer_world bank,installer,0.0003588077133649373,279
+244,categories__ward_ifakara,ward,0.0003515473923799922,280
+123,categories__installer_private,installer,0.0003458868387690018,281
+234,categories__lga_sumbawanga rural,lga,0.0003380558164734284,282
+336,categories__extraction_type_windmill,extraction_type,0.0003346438099777362,283
+48,categories__funder_magadini-makiwaru water,funder,0.00033163006629789975,284
+49,categories__funder_ministry of water,funder,0.0003046664094442423,285
+211,categories__lga_morogoro rural,lga,0.00029962162398790797,286
+28,categories__funder_dmdd,funder,0.00029193857222629347,287
+332,categories__extraction_type_other - swn 81,extraction_type,0.0002889177213362927,288
+235,categories__lga_tunduru,lga,0.0002816967370165609,289
+247,categories__ward_ihanda,ward,0.00027341206472786625,290
+262,categories__ward_lupalilo,ward,0.00024620198898543704,291
+344,categories__management_unknown,management,0.00024377718610421652,292
+204,categories__lga_mbarali,lga,0.00022844952936169037,293
+286,categories__ward_nkoma,ward,0.00022587804319849347,294
+32,categories__funder_finw,funder,0.00021646790688707065,295
+255,categories__ward_kibaoni,ward,0.0002125731032176797,296
+279,categories__ward_mkongo,ward,0.00020317178003667014,297
+115,categories__installer_kkkt _ konde and dwe,installer,0.00019887126307148724,298
+63,categories__funder_rudep,funder,0.0001975946463443505,299
+101,categories__installer_fini water,installer,0.00019546121317683487,300
+321,categories__extraction_type_cemo,extraction_type,0.00019157476709540336,301
+102,categories__installer_finw,installer,0.00018708152019868672,302
+78,categories__funder_wvt,funder,0.00018064101331425868,303
+58,categories__funder_private,funder,0.00017352090539467704,304
+295,categories__ward_usuka,ward,0.00016834323474856024,305
+137,categories__installer_water aid,installer,0.00014835962074730556,306
+67,categories__funder_swedish,funder,0.00014346446419791992,307
+249,categories__ward_imalinyi,ward,0.00013866284685742965,308
+297,categories__ward_vikindu,ward,0.00013798608589355962,309
+80,categories__installer_0,installer,0.00013720595830042537,310
+254,categories__ward_kanga,ward,0.00013162115040089097,311
+64,categories__funder_rural water supply and sanitat,funder,0.0001302579519399539,312
+275,categories__ward_masama mashariki,ward,0.00012943630650922067,313
+51,categories__funder_nethalan,funder,0.00012872743406957548,314
+35,categories__funder_go,funder,0.00012473731065031947,315
+299,categories__ward_yombo,ward,0.00012335039540578994,316
+31,categories__funder_fini water,funder,0.00011873315799376005,317
+45,categories__funder_lawatefuka water supply,funder,0.00011109838097606068,318
+130,categories__installer_shipo,installer,0.00010365420592388547,319
+276,categories__ward_matola,ward,0.00010276268858085586,320
+39,categories__funder_isf,funder,9.993327089978272e-05,321
+90,categories__installer_da,installer,9.519886898366773e-05,322
+83,categories__installer_adra,installer,9.188336562535066e-05,323
+374,categories__source_unknown,source,9.11971545193713e-05,324
+25,categories__funder_dh,funder,8.997172157496606e-05,325
+289,categories__ward_rujewa,ward,8.597597958469122e-05,326
+66,categories__funder_shipo,funder,8.518513785778243e-05,327
+278,categories__ward_mishamo,ward,8.005144110065884e-05,328
+82,categories__installer_acra,installer,7.905930548295145e-05,329
+269,categories__ward_makwale,ward,7.304129507357771e-05,330
+119,categories__installer_magadini-makiwaru wa,installer,7.05059552623424e-05,331
+261,categories__ward_kitunda,ward,6.910941531435434e-05,332
+282,categories__ward_mtwango,ward,6.0403967399057966e-05,333
+142,categories__installer_wvt,installer,5.410512299216256e-05,334
+107,categories__installer_handeni trunk main(,installer,5.0558917799814175e-05,335
+93,categories__installer_dh,installer,4.653564635812775e-05,336
+117,categories__installer_lawatefuka water sup,installer,3.5149246054546284e-05,337
+273,categories__ward_maramba,ward,3.3475146859321586e-05,338
+283,categories__ward_mvomero,ward,2.3116734263870358e-05,339
+264,categories__ward_magomeni,ward,1.7912539344130586e-05,340
+239,categories__ward_chalinze,ward,1.1985896305092564e-05,341
+359,categories__water_quality_fluoride abandoned,water_quality,0.0,342
+362,categories__water_quality_salty abandoned,water_quality,0.0,343
+266,categories__ward_mahongole,ward,0.0,344
+265,categories__ward_mahembe,ward,0.0,345
+263,categories__ward_mabwerebwere,ward,0.0,346
+243,categories__ward_hedaru,ward,0.0,347
+9,flags__year_conflict,year_conflict,0.0,348
+257,categories__ward_kikatiti,ward,0.0,349
+260,categories__ward_kirua vunjo kusini,ward,0.0,350
+284,categories__ward_nduruma,ward,0.0,351
+280,categories__ward_mlangali,ward,0.0,352
+250,categories__ward_isongole,ward,0.0,353
+252,categories__ward_kagongo,ward,0.0,354
+253,categories__ward_kakonko,ward,0.0,355
+242,categories__ward_diongoya,ward,0.0,356
+240,categories__ward_chanika,ward,0.0,357
+245,categories__ward_igongolo,ward,0.0,358
+268,categories__ward_makuyuni,ward,0.0,359
+291,categories__ward_siha mashariki,ward,0.0,360
+72,categories__funder_w.b,funder,0.0,361
+288,categories__ward_olkokola,ward,0.0,362
+310,categories__scheme_management_swc,scheme_management,0.0,363
+293,categories__ward_soga,ward,0.0,364
+296,categories__ward_uwemba,ward,0.0,365
+300,categories__ward_zinga/ikerege,ward,0.0,366
+131,categories__installer_tasaf,installer,0.0,367
+127,categories__installer_rwssp,installer,0.0,368
+47,categories__funder_lvia,funder,0.0,369
+311,categories__scheme_management_trust,scheme_management,0.0,370
+141,categories__installer_wu,installer,0.0,371
+135,categories__installer_villagers,installer,0.0,372
+110,categories__installer_isf,installer,0.0,373
+112,categories__installer_jica,installer,0.0,374
+322,categories__extraction_type_climax,extraction_type,0.0,375
+337,categories__extraction_type_infrequent_sklearn,extraction_type,0.0,376
+96,categories__installer_district water department,installer,0.0,377
+103,categories__installer_fw,installer,0.0,378
+340,categories__management_other - school,management,0.0,379
+343,categories__management_trust,management,0.0,380
+33,categories__funder_fw,funder,0.0,381
+381,categories__waterpoint_type_infrequent_sklearn,waterpoint_type,0.0,382

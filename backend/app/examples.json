@@ -1,0 +1,184 @@
+{
+  "request": {
+    "date_recorded": "3/14/13",
+    "longitude": 35.8,
+    "latitude": -6.2,
+    "amount_tsh": 0,
+    "gps_height": 1100,
+    "population": 250,
+    "construction_year": 2005,
+    "scheme_name": null,
+    "funder": "Government Of Tanzania",
+    "installer": "DWE",
+    "basin": "Internal",
+    "region": "Dodoma",
+    "lga": "Kondoa",
+    "ward": "Kolo",
+    "public_meeting": true,
+    "scheme_management": "VWC",
+    "permit": true,
+    "extraction_type": "india mark ii",
+    "management": "vwc",
+    "payment_type": "never pay",
+    "water_quality": "soft",
+    "source": "shallow well",
+    "waterpoint_type": "hand pump"
+  },
+  "health": {
+    "status": "healthy",
+    "model_loaded": true,
+    "preprocessor_loaded": true,
+    "model_name": "XGBoost",
+    "api_version": "1.0.0"
+  },
+  "model-info": {
+    "algorithm": "XGBoost",
+    "classification": "three-class classification",
+    "classes": [
+      "functional",
+      "functional needs repair",
+      "non functional"
+    ],
+    "transformed_features": 382,
+    "estimators": 260,
+    "representation": "CSR float32",
+    "repair_threshold": 0.6,
+    "temperature": 1,
+    "frozen_utc": "2026-12-24T19:56:57.627294+00:00",
+    "task": "Inspection-time waterpoint status classification"
+  },
+  "predict": {
+    "prediction": "non functional",
+    "probabilities": {
+      "functional": 0.4471832513809204,
+      "functional needs repair": 0.054885730147361755,
+      "non functional": 0.4979310631752014
+    },
+    "decision_probability": 0.4979310631752014,
+    "argmax_label": "non functional",
+    "override": false,
+    "repair_pass": false,
+    "repair_threshold": 0.6,
+    "decision_explanation": "The repair score is below 0.60. The stronger non-repair alternative wins."
+  },
+  "reliability": {
+    "prediction": "non functional",
+    "probabilities": {
+      "functional": 0.4471832513809204,
+      "functional needs repair": 0.054885730147361755,
+      "non functional": 0.4979310631752014
+    },
+    "decision_probability": 0.4979310631752014,
+    "argmax_label": "non functional",
+    "override": false,
+    "repair_pass": false,
+    "repair_threshold": 0.6,
+    "decision_explanation": "The repair score is below 0.60. The stronger non-repair alternative wins.",
+    "confidence": 0.4979310631752014,
+    "entropy": 0.8663972807564742,
+    "margin": 0.050747811794281006,
+    "confidence_cutoff": 0.7,
+    "operational_cutoff": null,
+    "policy": "Illustrative review only. No operational cutoff is configured. Unusual inputs do not establish error or danger.",
+    "abstain": true,
+    "ood_flag": false,
+    "ood_score": 0,
+    "ood_features": [],
+    "ood_reasons": [],
+    "missing_fields": [],
+    "input_indicators": {
+      "year_conflict": false,
+      "age_unknown": false,
+      "coordinates_valid": true,
+      "scheme_name_missing": true,
+      "population_zero": false,
+      "gps_height_zero": false,
+      "amount_zero": true
+    },
+    "review": true
+  },
+  "explain": {
+    "prediction": "non functional",
+    "probabilities": {
+      "functional": 0.4471832513809204,
+      "functional needs repair": 0.054885730147361755,
+      "non functional": 0.4979310631752014
+    },
+    "decision_probability": 0.4979310631752014,
+    "argmax_label": "non functional",
+    "override": false,
+    "repair_pass": false,
+    "repair_threshold": 0.6,
+    "decision_explanation": "The repair score is below 0.60. The stronger non-repair alternative wins.",
+    "contributions": [
+      {
+        "feature": "categories__extraction_type_gravity",
+        "predictor": "extraction_type",
+        "value": 0.3323849097308266,
+        "direction": "raises"
+      },
+      {
+        "feature": "categories__funder_government of tanzania",
+        "predictor": "funder",
+        "value": 0.13345177208146197,
+        "direction": "raises"
+      },
+      {
+        "feature": "categories__payment_type_never pay",
+        "predictor": "payment_type",
+        "value": 0.11390241705690642,
+        "direction": "raises"
+      },
+      {
+        "feature": "skewed__amount_tsh",
+        "predictor": "amount_tsh",
+        "value": 0.07541099273592408,
+        "direction": "raises"
+      },
+      {
+        "feature": "categories__management_vwc",
+        "predictor": "management",
+        "value": 0.0520361914033856,
+        "direction": "raises"
+      },
+      {
+        "feature": "categories__extraction_type_other",
+        "predictor": "extraction_type",
+        "value": -0.13317183153201767,
+        "direction": "lowers"
+      },
+      {
+        "feature": "categories__waterpoint_type_hand pump",
+        "predictor": "waterpoint_type",
+        "value": -0.09024551096362074,
+        "direction": "lowers"
+      },
+      {
+        "feature": "categories__waterpoint_type_other",
+        "predictor": "waterpoint_type",
+        "value": -0.07541735707134649,
+        "direction": "lowers"
+      },
+      {
+        "feature": "categories__payment_type_unknown",
+        "predictor": "payment_type",
+        "value": -0.06851096462591158,
+        "direction": "lowers"
+      },
+      {
+        "feature": "numeric__pump_age",
+        "predictor": "pump_age",
+        "value": -0.06184801158395203,
+        "direction": "lowers"
+      }
+    ],
+    "background_size": 200,
+    "empirical_base": 0.1340781396802049,
+    "library_base": 0.13446279794688795,
+    "raw_margin": 0.38390636444091797,
+    "contribution_sum": 0.24982833000374072,
+    "max_reconstruction_error": 2.9626984510144894e-7,
+    "interpretation": "Up to five transformed columns per direction. Signed SHAP values shift the final class raw margin. They are neither probabilities nor causal effects. The sum includes all 382 columns.",
+    "limitation": "SHAP 0.51.0 uses a scalar XGBoost intercept. Reconstruction uses empirical training margins and leaves contributions unchanged."
+  }
+}

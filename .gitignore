@@ -1,0 +1,43 @@
+# Local datasets and generated artifacts
+/*.csv
+/data/raw/*
+/data/processed/*
+/data/splits/*
+/models/*
+*.joblib
+*.pkl
+
+# Python and Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+
+# Local settings and secrets
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+Thumbs.db
+Desktop.ini
+
+# Local tooling and temporary exports
+.jupyter/
+.ruff_cache/
+.mypy_cache/
+.cache/
+*.tmp
+*.temp
+*.swp
+~$*
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.json
+/.local/
+/submission/*.zip

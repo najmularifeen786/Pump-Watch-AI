@@ -1,0 +1,383 @@
+column,feature,predictor
+0,skewed__amount_tsh,amount_tsh
+1,skewed__population,population
+2,numeric__gps_height,gps_height
+3,numeric__longitude,longitude
+4,numeric__latitude,latitude
+5,numeric__pump_age,pump_age
+6,numeric__recorded_year,recorded_year
+7,numeric__month_sin,month_sin
+8,numeric__month_cos,month_cos
+9,flags__year_conflict,year_conflict
+10,flags__age_unknown,age_unknown
+11,flags__coordinates_valid,coordinates_valid
+12,flags__scheme_name_missing,scheme_name_missing
+13,flags__population_zero,population_zero
+14,flags__gps_height_zero,gps_height_zero
+15,flags__amount_zero,amount_zero
+16,categories__funder_0,funder
+17,categories__funder___missing__,funder
+18,categories__funder_adb,funder
+19,categories__funder_adra,funder
+20,categories__funder_amref,funder
+21,categories__funder_ces (gmbh),funder
+22,categories__funder_ces(gmbh),funder
+23,categories__funder_danida,funder
+24,categories__funder_ded,funder
+25,categories__funder_dh,funder
+26,categories__funder_dhv,funder
+27,categories__funder_district council,funder
+28,categories__funder_dmdd,funder
+29,categories__funder_dwe,funder
+30,categories__funder_dwsp,funder
+31,categories__funder_fini water,funder
+32,categories__funder_finw,funder
+33,categories__funder_fw,funder
+34,categories__funder_germany republi,funder
+35,categories__funder_go,funder
+36,categories__funder_government of tanzania,funder
+37,categories__funder_hesawa,funder
+38,categories__funder_hifab,funder
+39,categories__funder_isf,funder
+40,categories__funder_jaica,funder
+41,categories__funder_jica,funder
+42,categories__funder_kiliwater,funder
+43,categories__funder_kkkt,funder
+44,categories__funder_kkkt_makwale,funder
+45,categories__funder_lawatefuka water supply,funder
+46,categories__funder_lga,funder
+47,categories__funder_lvia,funder
+48,categories__funder_magadini-makiwaru water,funder
+49,categories__funder_ministry of water,funder
+50,categories__funder_mission,funder
+51,categories__funder_nethalan,funder
+52,categories__funder_netherlands,funder
+53,categories__funder_norad,funder
+54,categories__funder_oikos e.afrika,funder
+55,categories__funder_oxfam,funder
+56,categories__funder_oxfarm,funder
+57,categories__funder_plan int,funder
+58,categories__funder_private,funder
+59,categories__funder_private individual,funder
+60,categories__funder_rc,funder
+61,categories__funder_rc church,funder
+62,categories__funder_roman,funder
+63,categories__funder_rudep,funder
+64,categories__funder_rural water supply and sanitat,funder
+65,categories__funder_rwssp,funder
+66,categories__funder_shipo,funder
+67,categories__funder_swedish,funder
+68,categories__funder_tasaf,funder
+69,categories__funder_tcrs,funder
+70,categories__funder_unhcr,funder
+71,categories__funder_unicef,funder
+72,categories__funder_w.b,funder
+73,categories__funder_water,funder
+74,categories__funder_wateraid,funder
+75,categories__funder_world bank,funder
+76,categories__funder_world vision,funder
+77,categories__funder_wsdp,funder
+78,categories__funder_wvt,funder
+79,categories__funder_infrequent_sklearn,funder
+80,categories__installer_0,installer
+81,categories__installer___missing__,installer
+82,categories__installer_acra,installer
+83,categories__installer_adra,installer
+84,categories__installer_amref,installer
+85,categories__installer_centr,installer
+86,categories__installer_central government,installer
+87,categories__installer_ces,installer
+88,categories__installer_commu,installer
+89,categories__installer_community,installer
+90,categories__installer_da,installer
+91,categories__installer_danid,installer
+92,categories__installer_danida,installer
+93,categories__installer_dh,installer
+94,categories__installer_distri,installer
+95,categories__installer_district council,installer
+96,categories__installer_district water department,installer
+97,categories__installer_dmdd,installer
+98,categories__installer_dw,installer
+99,categories__installer_dwe,installer
+100,categories__installer_dwsp,installer
+101,categories__installer_fini water,installer
+102,categories__installer_finw,installer
+103,categories__installer_fw,installer
+104,categories__installer_gove,installer
+105,categories__installer_gover,installer
+106,categories__installer_government,installer
+107,categories__installer_handeni trunk main(,installer
+108,categories__installer_hesawa,installer
+109,categories__installer_idara ya maji,installer
+110,categories__installer_isf,installer
+111,categories__installer_jaica,installer
+112,categories__installer_jica,installer
+113,categories__installer_kiliwater,installer
+114,categories__installer_kkkt,installer
+115,categories__installer_kkkt _ konde and dwe,installer
+116,categories__installer_kuwait,installer
+117,categories__installer_lawatefuka water sup,installer
+118,categories__installer_lga,installer
+119,categories__installer_magadini-makiwaru wa,installer
+120,categories__installer_mwe,installer
+121,categories__installer_norad,installer
+122,categories__installer_oxfam,installer
+123,categories__installer_private,installer
+124,categories__installer_rc,installer
+125,categories__installer_rc church,installer
+126,categories__installer_rwe,installer
+127,categories__installer_rwssp,installer
+128,categories__installer_sema,installer
+129,categories__installer_sengerema water department,installer
+130,categories__installer_shipo,installer
+131,categories__installer_tasaf,installer
+132,categories__installer_tcrs,installer
+133,categories__installer_twesa,installer
+134,categories__installer_unicef,installer
+135,categories__installer_villagers,installer
+136,categories__installer_wananchi,installer
+137,categories__installer_water aid,installer
+138,categories__installer_wedeco,installer
+139,categories__installer_world bank,installer
+140,categories__installer_world vision,installer
+141,categories__installer_wu,installer
+142,categories__installer_wvt,installer
+143,categories__installer_infrequent_sklearn,installer
+144,categories__basin_internal,basin
+145,categories__basin_lake nyasa,basin
+146,categories__basin_lake rukwa,basin
+147,categories__basin_lake tanganyika,basin
+148,categories__basin_lake victoria,basin
+149,categories__basin_pangani,basin
+150,categories__basin_rufiji,basin
+151,categories__basin_ruvuma / southern coast,basin
+152,categories__basin_wami / ruvu,basin
+153,categories__region_arusha,region
+154,categories__region_dar es salaam,region
+155,categories__region_dodoma,region
+156,categories__region_iringa,region
+157,categories__region_kagera,region
+158,categories__region_kigoma,region
+159,categories__region_kilimanjaro,region
+160,categories__region_lindi,region
+161,categories__region_manyara,region
+162,categories__region_mara,region
+163,categories__region_mbeya,region
+164,categories__region_morogoro,region
+165,categories__region_mtwara,region
+166,categories__region_mwanza,region
+167,categories__region_pwani,region
+168,categories__region_rukwa,region
+169,categories__region_ruvuma,region
+170,categories__region_shinyanga,region
+171,categories__region_singida,region
+172,categories__region_tabora,region
+173,categories__region_tanga,region
+174,categories__lga_arusha rural,lga
+175,categories__lga_babati,lga
+176,categories__lga_bagamoyo,lga
+177,categories__lga_bariadi,lga
+178,categories__lga_bukoba rural,lga
+179,categories__lga_bukombe,lga
+180,categories__lga_bunda,lga
+181,categories__lga_geita,lga
+182,categories__lga_hai,lga
+183,categories__lga_ilala,lga
+184,categories__lga_iramba,lga
+185,categories__lga_iringa rural,lga
+186,categories__lga_kahama,lga
+187,categories__lga_karagwe,lga
+188,categories__lga_kasulu,lga
+189,categories__lga_kibondo,lga
+190,categories__lga_kigoma rural,lga
+191,categories__lga_kilombero,lga
+192,categories__lga_kilosa,lga
+193,categories__lga_kilwa,lga
+194,categories__lga_kondoa,lga
+195,categories__lga_korogwe,lga
+196,categories__lga_kwimba,lga
+197,categories__lga_kyela,lga
+198,categories__lga_ludewa,lga
+199,categories__lga_lushoto,lga
+200,categories__lga_magu,lga
+201,categories__lga_makete,lga
+202,categories__lga_masasi,lga
+203,categories__lga_maswa,lga
+204,categories__lga_mbarali,lga
+205,categories__lga_mbeya rural,lga
+206,categories__lga_mbinga,lga
+207,categories__lga_mbozi,lga
+208,categories__lga_meatu,lga
+209,categories__lga_meru,lga
+210,categories__lga_mkuranga,lga
+211,categories__lga_morogoro rural,lga
+212,categories__lga_moshi rural,lga
+213,categories__lga_mpanda,lga
+214,categories__lga_mpwapwa,lga
+215,categories__lga_mtwara rural,lga
+216,categories__lga_mufindi,lga
+217,categories__lga_muleba,lga
+218,categories__lga_mvomero,lga
+219,categories__lga_mwanga,lga
+220,categories__lga_namtumbo,lga
+221,categories__lga_ngara,lga
+222,categories__lga_njombe,lga
+223,categories__lga_nkasi,lga
+224,categories__lga_nzega,lga
+225,categories__lga_rombo,lga
+226,categories__lga_rufiji,lga
+227,categories__lga_rungwe,lga
+228,categories__lga_same,lga
+229,categories__lga_serengeti,lga
+230,categories__lga_shinyanga rural,lga
+231,categories__lga_siha,lga
+232,categories__lga_singida rural,lga
+233,categories__lga_songea rural,lga
+234,categories__lga_sumbawanga rural,lga
+235,categories__lga_tunduru,lga
+236,categories__lga_ulanga,lga
+237,categories__lga_infrequent_sklearn,lga
+238,categories__ward_bugarama,ward
+239,categories__ward_chalinze,ward
+240,categories__ward_chanika,ward
+241,categories__ward_chinamili,ward
+242,categories__ward_diongoya,ward
+243,categories__ward_hedaru,ward
+244,categories__ward_ifakara,ward
+245,categories__ward_igongolo,ward
+246,categories__ward_igosi,ward
+247,categories__ward_ihanda,ward
+248,categories__ward_ilolangulu,ward
+249,categories__ward_imalinyi,ward
+250,categories__ward_isongole,ward
+251,categories__ward_itete,ward
+252,categories__ward_kagongo,ward
+253,categories__ward_kakonko,ward
+254,categories__ward_kanga,ward
+255,categories__ward_kibaoni,ward
+256,categories__ward_kidatu,ward
+257,categories__ward_kikatiti,ward
+258,categories__ward_kimochi,ward
+259,categories__ward_kiranyi,ward
+260,categories__ward_kirua vunjo kusini,ward
+261,categories__ward_kitunda,ward
+262,categories__ward_lupalilo,ward
+263,categories__ward_mabwerebwere,ward
+264,categories__ward_magomeni,ward
+265,categories__ward_mahembe,ward
+266,categories__ward_mahongole,ward
+267,categories__ward_maji ya chai,ward
+268,categories__ward_makuyuni,ward
+269,categories__ward_makwale,ward
+270,categories__ward_malindi,ward
+271,categories__ward_mamire,ward
+272,categories__ward_maposeni,ward
+273,categories__ward_maramba,ward
+274,categories__ward_masama magharibi,ward
+275,categories__ward_masama mashariki,ward
+276,categories__ward_matola,ward
+277,categories__ward_mdandu,ward
+278,categories__ward_mishamo,ward
+279,categories__ward_mkongo,ward
+280,categories__ward_mlangali,ward
+281,categories__ward_msindo,ward
+282,categories__ward_mtwango,ward
+283,categories__ward_mvomero,ward
+284,categories__ward_nduruma,ward
+285,categories__ward_ngarenanyuki,ward
+286,categories__ward_nkoma,ward
+287,categories__ward_nkungulu,ward
+288,categories__ward_olkokola,ward
+289,categories__ward_rujewa,ward
+290,categories__ward_siha kati,ward
+291,categories__ward_siha mashariki,ward
+292,categories__ward_simbo,ward
+293,categories__ward_soga,ward
+294,categories__ward_tinde,ward
+295,categories__ward_usuka,ward
+296,categories__ward_uwemba,ward
+297,categories__ward_vikindu,ward
+298,categories__ward_wanging'ombe,ward
+299,categories__ward_yombo,ward
+300,categories__ward_zinga/ikerege,ward
+301,categories__ward_infrequent_sklearn,ward
+302,categories__public_meeting___missing__,public_meeting
+303,categories__public_meeting_false,public_meeting
+304,categories__public_meeting_true,public_meeting
+305,categories__scheme_management___missing__,scheme_management
+306,categories__scheme_management_company,scheme_management
+307,categories__scheme_management_other,scheme_management
+308,categories__scheme_management_parastatal,scheme_management
+309,categories__scheme_management_private operator,scheme_management
+310,categories__scheme_management_swc,scheme_management
+311,categories__scheme_management_trust,scheme_management
+312,categories__scheme_management_vwc,scheme_management
+313,categories__scheme_management_water authority,scheme_management
+314,categories__scheme_management_water board,scheme_management
+315,categories__scheme_management_wua,scheme_management
+316,categories__scheme_management_wug,scheme_management
+317,categories__permit___missing__,permit
+318,categories__permit_false,permit
+319,categories__permit_true,permit
+320,categories__extraction_type_afridev,extraction_type
+321,categories__extraction_type_cemo,extraction_type
+322,categories__extraction_type_climax,extraction_type
+323,categories__extraction_type_gravity,extraction_type
+324,categories__extraction_type_india mark ii,extraction_type
+325,categories__extraction_type_india mark iii,extraction_type
+326,categories__extraction_type_ksb,extraction_type
+327,categories__extraction_type_mono,extraction_type
+328,categories__extraction_type_nira/tanira,extraction_type
+329,categories__extraction_type_other,extraction_type
+330,categories__extraction_type_other - play pump,extraction_type
+331,categories__extraction_type_other - rope pump,extraction_type
+332,categories__extraction_type_other - swn 81,extraction_type
+333,categories__extraction_type_submersible,extraction_type
+334,categories__extraction_type_swn 80,extraction_type
+335,categories__extraction_type_walimi,extraction_type
+336,categories__extraction_type_windmill,extraction_type
+337,categories__extraction_type_infrequent_sklearn,extraction_type
+338,categories__management_company,management
+339,categories__management_other,management
+340,categories__management_other - school,management
+341,categories__management_parastatal,management
+342,categories__management_private operator,management
+343,categories__management_trust,management
+344,categories__management_unknown,management
+345,categories__management_vwc,management
+346,categories__management_water authority,management
+347,categories__management_water board,management
+348,categories__management_wua,management
+349,categories__management_wug,management
+350,categories__payment_type_annually,payment_type
+351,categories__payment_type_monthly,payment_type
+352,categories__payment_type_never pay,payment_type
+353,categories__payment_type_on failure,payment_type
+354,categories__payment_type_other,payment_type
+355,categories__payment_type_per bucket,payment_type
+356,categories__payment_type_unknown,payment_type
+357,categories__water_quality_coloured,water_quality
+358,categories__water_quality_fluoride,water_quality
+359,categories__water_quality_fluoride abandoned,water_quality
+360,categories__water_quality_milky,water_quality
+361,categories__water_quality_salty,water_quality
+362,categories__water_quality_salty abandoned,water_quality
+363,categories__water_quality_soft,water_quality
+364,categories__water_quality_unknown,water_quality
+365,categories__source_dam,source
+366,categories__source_hand dtw,source
+367,categories__source_lake,source
+368,categories__source_machine dbh,source
+369,categories__source_other,source
+370,categories__source_rainwater harvesting,source
+371,categories__source_river,source
+372,categories__source_shallow well,source
+373,categories__source_spring,source
+374,categories__source_unknown,source
+375,categories__waterpoint_type_cattle trough,waterpoint_type
+376,categories__waterpoint_type_communal standpipe,waterpoint_type
+377,categories__waterpoint_type_communal standpipe multiple,waterpoint_type
+378,categories__waterpoint_type_hand pump,waterpoint_type
+379,categories__waterpoint_type_improved spring,waterpoint_type
+380,categories__waterpoint_type_other,waterpoint_type
+381,categories__waterpoint_type_infrequent_sklearn,waterpoint_type
